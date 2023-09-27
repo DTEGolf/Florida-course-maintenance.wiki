@@ -1,5 +1,7 @@
 Golf course superintendents are the unsung heroes behind the velvety fairways and impeccable greens that golfers admire. A critical aspect of their role involves managing the mowing schedule, which plays a pivotal role in maintaining the course's overall health and aesthetics. In this article, we'll delve into the strategies employed by golf course superintendents to ensure a meticulously maintained mowing schedule.
 
+![Screenshot 2023-09-27 150944](https://github.com/DTEGolf/Florida-course-maintenance/assets/141317568/cd21559c-8e85-4824-840f-7d55ba8e5596)
+
 ## Understanding Grass Types
 ### Grass Variety Matters
 Different areas of a golf course may be covered with various grass species, each with unique growth patterns and requirements. Superintendents must have an in-depth understanding of the grass types on their course. Common varieties include Bermuda grass, Bentgrass, and Kentucky Bluegrass, each demanding distinct mowing techniques.
